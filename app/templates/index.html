@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal AI Assistant</title>
+    <link rel="stylesheet" href="/static/css/main.css">
+</head>
+<body>
+    <div id="app">
+        <aside id="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-title">Assistant</div>
+                <button id="refresh-sidebar" type="button" title="Обновить">↻</button>
+            </div>
+
+            <section class="sidebar-section">
+                <div class="sidebar-section-header">
+                    <span>Ритмы</span>
+                    <button class="sidebar-add" type="button" data-type="rhythm">+</button>
+                </div>
+                <div id="rhythms-list" class="sidebar-list">
+                    <div class="sidebar-muted">загрузка...</div>
+                </div>
+            </section>
+
+            <section class="sidebar-section">
+                <div class="sidebar-section-header">
+                    <span>Задачи</span>
+                    <button class="sidebar-add" type="button" data-type="task">+</button>
+                </div>
+                <div id="tasks-list" class="sidebar-list">
+                    <div class="sidebar-muted">загрузка...</div>
+                </div>
+            </section>
+
+            <section class="sidebar-section">
+                <div class="sidebar-section-header">
+                    <span>Цели</span>
+                    <button class="sidebar-add" type="button" data-type="goal">+</button>
+                </div>
+                <div id="goals-list" class="sidebar-list">
+                    <div class="sidebar-muted">загрузка...</div>
+                </div>
+            </section>
+
+            <section class="sidebar-section">
+                <div class="sidebar-section-header">
+                    <span>Данные</span>
+                </div>
+                <div id="integrations-list" class="sidebar-list">
+                    <div class="sidebar-muted">загрузка...</div>
+                </div>
+            </section>
+        </aside>
+        <main id="chat">
+            <div id="messages"></div>
+            <div id="input-area">
+                <textarea
+                    id="input"
+                    placeholder="Напиши что-нибудь..."
+                    rows="1"
+                ></textarea>
+                <button id="send" type="button">→</button>
+            </div>
+        </main>
+    </div>
+    <script src="/static/js/sidebar.js"></script>
+    <script src="/static/js/notifications.js"></script>
+    <script src="/static/js/chat.js"></script>
+</body>
+</html>
